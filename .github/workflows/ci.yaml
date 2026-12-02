@@ -109,4 +109,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: dmetzler1988-org/container-workflows/.github/workflows/dependabot-automerge.yaml@2f4c0f882c001376ac83a797917b625941cc46fa # v2.0.2
+    uses: dmetzler1988-org/container-workflows/.github/workflows/dependabot-automerge.yaml@1d6b155129a4c931ad5b68bad1baaf2a8d6e5c0a # v2.2.0
