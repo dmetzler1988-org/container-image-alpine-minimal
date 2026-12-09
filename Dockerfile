@@ -2,7 +2,7 @@
 
 # No digest here on purpose: Dependabot can then propose the next Alpine release. CI pins the digest at build
 # time with --build-context and records it in versions.lock (see DECISIONS.md, "FROM digest exception").
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Set by CI (full version and digest). Local builds keep "unknown"; tests skip the label check then.
 ARG ALPINE_IMAGE=unknown
